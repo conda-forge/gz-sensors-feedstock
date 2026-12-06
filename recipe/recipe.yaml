@@ -95,7 +95,4 @@ about:
 extra:
   feedstock-name: ${{ repo_name }}
   recipe-maintainers:
-    - wolfv
-    - traversaro
-    - Tobias-Fischer
-    - j-rivero
+    - conda-forge/gz-sim
